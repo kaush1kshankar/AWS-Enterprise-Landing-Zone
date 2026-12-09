@@ -1,0 +1,52 @@
+# Terraform local state, cache, and plan files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Sensitive variable files (allow checked-in *.tfvars.example files only)
+*.tfvars
+!*.tfvars.example
+*.auto.tfvars
+!*.auto.tfvars.example
+
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# Tool caches
+.tflint.d/
+.checkov_cache/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Local planning and workflow tracking files
+AGENTS.md
+GOALS.md
+ROADMAP.md
+PROGRESS.md
